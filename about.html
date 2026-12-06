@@ -118,6 +118,20 @@
       <p class="note"><strong>Soal keamanan data:</strong> situs ini tidak memiliki formulir pendaftaran, checkout, atau pengiriman data sensitif. Kami tidak pernah meminta password, seed phrase, PIN, nomor kartu, atau kunci API lewat email maupun formulir — jangan kirim data seperti itu ke kami dalam bentuk apa pun. Email hanya dipakai untuk pertanyaan dan pesanan produk.</p>
     </section>
 
+    <section class="section" id="metodologi" aria-labelledby="metodologi-title">
+      <h2 class="section-title" id="metodologi-title">Metodologi — XMRLABS Fact Protocol</h2>
+      <p class="section-lead">Analisis kami tidak berjalan dengan insting. Ada satu protokol bernama yang dipakai konsisten di konten edukasi maupun di dalam skill yang kami jual — supaya yang diingat pembaca adalah <strong>sistemnya</strong>, bukan sekadar siapa yang menulisnya.</p>
+      <ol class="rule-list">
+        <li><strong>Sumber primer dulu.</strong> Klaim faktual dilacak ke sumber primer atau media yang dapat diverifikasi; sumber selalu dicantumkan agar bisa dicek ulang.</li>
+        <li><strong>Pisahkan per klaim.</strong> Setiap klaim diberi label <strong>Fakta</strong>, <strong>Opini</strong>, atau <strong>Belum Terkonfirmasi</strong> — tidak dicampur dalam satu paragraf.</li>
+        <li><strong>Konfrontasikan konflik.</strong> Perbedaan antar-sumber ditampilkan apa adanya, tidak dirata-rata dan tidak dibuang diam-diam.</li>
+        <li><strong>Nyatakan tingkat keyakinan.</strong> Setiap temuan penting disertai seberapa kuat buktinya menopangnya.</li>
+        <li><strong>Verifikasi output AI.</strong> Sebagian riset dan draf dibantu agent AI; hasilnya tetap dicek ke sumber primer sebelum diterbitkan, karena output AI bisa keliru.</li>
+        <li><strong>Koreksi pada sumbernya.</strong> Kesalahan yang terkonfirmasi dikoreksi pada konten terkait, bukan dibiarkan.</li>
+      </ol>
+      <p class="note">Protokol inilah isi workflow skill <em>Deep Research Agent</em> dan <em>Fact vs Opinion Checker</em> di halaman <a href="skills.html">Skills</a> — produk berbayar yang terpisah dari konten edukasi gratis di kanal kami.</p>
+    </section>
+
     <section class="section" id="jalur" aria-labelledby="jalur-title">
       <h2 class="section-title" id="jalur-title">Edukasi vs Produk — Tidak Dicampur</h2>
       <div class="skill-grid">
@@ -174,6 +188,15 @@
           <ul class="skill-list">
             <li>Contoh struktur output tiap skill ditampilkan di halaman <a href="skills.html#contoh-output">Skills</a></li>
             <li>Yang gagal diuji tidak kami jual sebagai produk jadi</li>
+          </ul>
+        </article>
+        <article class="card skill-card">
+          <span class="skill-tag">Bukti 4 · Sebelum vs sesudah</span>
+          <h3>Demo Context Prune (Internal)</h3>
+          <p class="skill-desc">Skenario uji internal 15 November 2026: agent riset yang konteksnya menumpuk. <strong>Sebelum:</strong> agent memakai catatan jadwal lama (Selasa–Kamis) dan menyimpulkan jadwal yang keliru. <strong>Sesudah:</strong> materi diklasifikasikan (inti / durabel / sementara / noise), fakta baru menang atas memori usang, dan konflik ditandai untuk keputusan manusia.</p>
+          <ul class="skill-list">
+            <li>Ini demo proses internal dengan skenario uji — <strong>bukan hasil klien</strong></li>
+            <li>Menunjukkan persis apa yang diubah XMRLABS Fact Protocol pada output agent</li>
           </ul>
         </article>
       </div>
