@@ -853,3 +853,36 @@ tbody tr:hover { background: var(--c-accent-8); }
   a { color: #111; text-decoration: underline; }
   .card, .note, .contact-list, .bundle, .steps li, .faq details { border-color: #ccc; background: #fff; }
 }
+
+/* ------------------------------------------------------ branding lockup & portfolio (2026-12) */
+.brand--lockup { font-size: clamp(1.05rem, 0.95rem + 0.7vw, 1.35rem); }
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-4);
+  margin-top: var(--s-8);
+}
+.portfolio-grid figure { margin: 0; }
+.portfolio-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+}
+.portfolio-grid figcaption {
+  margin-top: var(--s-2);
+  font-size: var(--t-xs);
+  line-height: 1.55;
+  color: var(--c-muted);
+}
+@media (max-width: 960px) { .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .portfolio-grid { grid-template-columns: 1fr; } }
+.track-label {
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+}

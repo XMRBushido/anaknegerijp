@@ -1,6 +1,6 @@
 # anaknegerijp
 
-Website & halaman legal **Anaknegeri JP** (@XMRLABS).
+Website & halaman legal **XMRLABS x @Anaknegeri JP** — identitas utama tunggal, dikelola solo oleh XMRBUSHIDO (lihat `about.html`). `@anaknegeri_co.jp` adalah handle Instagram/TikTok dari identitas yang sama; `xmrbushido` hanya nama akun GitHub pemilik repo (muncul di URL hosting), bukan brand publik.
 
 - Live: https://xmrbushido.github.io/anaknegerijp/
 - Deploy: push ke `main` → GitHub Pages build otomatis dari root.
@@ -10,7 +10,9 @@ Website & halaman legal **Anaknegeri JP** (@XMRLABS).
 | Path | Isi |
 |---|---|
 | `index.html` | Beranda |
-| `skills.html` | Katalog Skills AI Agent (jual skill siap pasang) |
+| `about.html` | Tentang: operator solo, kontak resmi, edukasi vs produk, portofolio, disclaimer AI |
+| `skills.html` | Katalog Skills AI Agent (produk berbayar terpisah dari edukasi) |
+| `portfolio/` | Thumbnail contoh poster untuk halaman Tentang (sumber asli di `posters/`) |
 | `layanan.html` | Layanan bisnis & paket manajemen media sosial |
 | `security-audit.html` | Layanan security audit workstation AI agent |
 | `terms.html` | Terms of Service |

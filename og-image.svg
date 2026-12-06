@@ -31,8 +31,7 @@
 
   <line x1="88" y1="510" x2="1112" y2="510" stroke="#232936" stroke-width="2"/>
 
-  <text x="88" y="564" font-family="Georgia, 'Times New Roman', serif" font-size="34"
-        fill="#EDEAE1" letter-spacing="0.5">ANAKNEGERI<tspan fill="#CBA978">JP</tspan></text>
+  <text x="88" y="564" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#EDEAE1" letter-spacing="0.5">XMRLABS <tspan fill="#CBA978">x @Anaknegeri JP</tspan></text>
   <text x="1112" y="564" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial" font-size="24"
-        fill="#6E7480">@anaknegeri_co.jp · @XMRLABS</text>
+        fill="#6E7480">@anaknegeri_co.jp</text>
 </svg>

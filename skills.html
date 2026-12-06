@@ -36,11 +36,12 @@
 
 <div class="wrap">
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Anaknegeri JP — beranda"><img class="brand-icon" src="app-icon.png" alt="" aria-hidden="true"><span>ANAKNEGERI<em>JP</em></span></a>
+    <a class="brand brand--lockup" href="./" aria-label="XMRLABS x @Anaknegeri JP — beranda"><img class="brand-icon" src="app-icon.png" alt="" aria-hidden="true"><span>XMRLABS<em> x @Anaknegeri JP</em></span></a>
     <nav class="site-nav" aria-label="Navigasi utama">
       <a href="./">Beranda</a>
       <a href="skills.html" aria-current="page">Skills</a>
       <a href="layanan.html">Layanan</a>
+      <a href="about.html">Tentang</a>
       <a href="security-audit.html">Security Audit</a>
       <a href="terms.html">Terms of Service</a>
       <a href="privacy.html">Privacy Policy</a>
@@ -50,11 +51,12 @@
   <main id="main" tabindex="-1">
 
     <section class="hero hero--skills">
-      <p class="eyebrow">Skills AI Agent</p>
+      <p class="eyebrow">Produk · Skills AI Agent</p>
       <h1>Agent AI kamu, <em>dilatih pakai workflow riset</em> yang sudah teruji.</h1>
-      <p class="lead">Paket skill siap pasang untuk AI agent: riset berlapis sumber, pemisahan fakta dan opini, sampai analisis crypto dan makro. Sekali pasang, langsung dipakai.</p>
+      <p class="lead">Paket skill siap pasang untuk AI agent: riset berlapis sumber, pemisahan fakta dan opini, sampai analisis crypto dan makro. Sekali pasang, langsung dipakai. <strong>Halaman ini adalah etalase produk berbayar</strong> — terpisah dari konten edukasi gratis di Instagram/TikTok/Facebook dan beranda situs ini. Setiap kartu mencantumkan harga dan isi deliverable-nya.</p>
       <div class="actions">
         <a class="btn btn--primary" href="#katalog">Lihat Katalog</a>
+        <a class="btn btn--ghost" href="#contoh-output">Contoh Output</a>
         <a class="btn btn--ghost" href="#cara">Cara Kerja</a>
       </div>
       <ul class="trust-list">
@@ -66,6 +68,7 @@
 
     <section class="section" id="katalog" aria-labelledby="katalog-title">
       <h2 class="section-title" id="katalog-title">Katalog Skill</h2>
+      <p class="note"><strong>Yang Anda terima pada setiap pembelian skill:</strong> satu file <code>SKILL.md</code> (paket instruksi siap pasang) + panduan pasang yang disesuaikan dengan agent yang Anda sebutkan saat memesan. File dikirim ke email pembeli setelah pembayaran terkonfirmasi dan pesanan kami konfirmasi. Lisensi satu pengguna — lihat <a href="terms.html">Terms of Service</a>. Setup manual oleh kami tidak termasuk, kecuali memesan paket “Khusus” di bawah.</p>
       <div class="chip-row" role="group" aria-label="Filter kategori">
         <button class="chip" type="button" data-f="all" aria-pressed="true">Semua</button>
         <button class="chip" type="button" data-f="riset" aria-pressed="false">Riset</button>
@@ -222,12 +225,47 @@
       </div>
     </section>
 
+    <section class="section" id="contoh-output" aria-labelledby="contoh-output-title">
+      <h2 class="section-title" id="contoh-output-title">Contoh Output &amp; Cara Skill Bekerja</h2>
+      <p class="section-lead">Kami belum mempublikasikan testimoni pembeli. Yang bisa Anda nilai sekarang adalah <strong>bentuk output-nya</strong> — ini contoh struktur hasil workflow yang sama yang dipakai di konten edukasi kami sendiri. Ini ilustrasi format, bukan data riset aktual dan bukan janji hasil.</p>
+      <div class="skill-grid">
+        <article class="card skill-card">
+          <span class="skill-tag">Contoh · Deep Research Agent</span>
+          <h3>Struktur Laporan Riset</h3>
+          <ul class="skill-list">
+            <li><strong>Ringkasan</strong> — jawaban dalam beberapa kalimat</li>
+            <li><strong>Fakta</strong> — klaim terverifikasi, masing-masing dengan sumber</li>
+            <li><strong>Opini &amp; Belum Terkonfirmasi</strong> — dipisah, tidak dicampur ke fakta</li>
+            <li><strong>Konflik antar-sumber + tingkat keyakinan</strong> — perbedaan ditampilkan, bukan dirata-rata</li>
+          </ul>
+        </article>
+        <article class="card skill-card">
+          <span class="skill-tag">Contoh · Fact vs Opinion Checker</span>
+          <h3>Pelabelan Per Klaim</h3>
+          <ul class="skill-list">
+            <li>Satu teks panjang dipecah per klaim, bukan dinilai secara keseluruhan</li>
+            <li>Tiap klaim: label Fakta/Opini/Belum Terkonfirmasi + sumbernya</li>
+            <li>Klaim tanpa sumber yang cukup ditandai — tidak otomatis dianggap fakta</li>
+          </ul>
+        </article>
+        <article class="card skill-card">
+          <span class="skill-tag">Contoh · Content Creator</span>
+          <h3>Feed Nyata yang Bisa Dibuka</h3>
+          <p class="skill-desc">Poster, caption, dan jadwal di <a href="https://www.instagram.com/anaknegeri_co.jp/" rel="me noopener noreferrer" target="_blank">@anaknegeri_co.jp</a> adalah hasil workflow ini yang berjalan di kanal kami sendiri — contoh posternya ditampilkan di <a href="about.html#portofolio">halaman Tentang</a>.</p>
+          <ul class="skill-list">
+            <li>Riset topik → poster 1080×1350 → caption → jadwal: proses yang sama</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note"><strong>Proses di baliknya:</strong> riset kebutuhan → tulis <code>SKILL.md</code> → uji kasus normal, ambigu, dan edge → audit. Skill yang gagal diuji tidak dijual sebagai produk jadi. Detail bukti kerja ada di <a href="about.html#portofolio">halaman Tentang → Portofolio</a>.</p>
+    </section>
+
     <section class="section" id="cara" aria-labelledby="cara-title">
       <h2 class="section-title" id="cara-title">Cara Kerja</h2>
       <ol class="steps">
         <li><b>Pilih skill</b><span>Tentukan skill yang kamu butuhkan dari katalog.</span></li>
-        <li><b>Pesan &amp; bayar</b><span>Hubungi kami lewat email. Detail pembayaran dikirim setelah pesan masuk.</span></li>
-        <li><b>Terima file</b><span>Kamu menerima paket skill beserta panduan pasang.</span></li>
+        <li><b>Pesan &amp; bayar</b><span>Hubungi kami lewat email. Detail pembayaran dikirim setelah pesan masuk. Kirim hanya nama, email, dan produk yang dipesan — jangan kirim password, seed phrase, PIN, atau kunci API dalam bentuk apa pun.</span></li>
+        <li><b>Terima file</b><span>Kamu menerima file <code>SKILL.md</code> beserta panduan pasang di alamat email yang kamu berikan, setelah pesanan dan pembayaran terkonfirmasi.</span></li>
         <li><b>Pasang di agent</b><span>Salin ke agent pilihanmu dan langsung jalankan.</span></li>
       </ol>
     </section>
@@ -248,6 +286,10 @@
           <p>Klik tombol Pesan di kartu produk untuk mengirim email pesanan. Kami akan membalas dengan instruksi pembayaran, lalu file skill dikirimkan ke alamat email Anda.</p>
         </details>
         <details>
+          <summary>Apakah output AI dari skill ini selalu akurat?</summary>
+          <p>Tidak selalu. Model AI bisa keliru, melewatkan konteks, atau memakai data yang sudah kedaluwarsa. Skill kami dirancang supaya klaim penting selalu disertai sumber dan label fakta/opini/belum terkonfirmasi — tetapi Anda tetap wajib memverifikasi output ke sumber primer sebelum memakainya untuk keputusan apa pun, terutama keputusan finansial.</p>
+        </details>
+        <details>
           <summary>Bagaimana kalau tidak cocok?</summary>
           <p>Kebijakan refund dan pengembalian dana mengikuti <a href="terms.html">Terms of Service</a>. Hubungi kami di email kontak untuk meninjau kasus spesifik Anda.</p>
         </details>
@@ -265,10 +307,11 @@
         <article class="card skill-card">
           <span class="skill-tag">Khusus</span>
           <h3>Jasa Setup Agent</h3>
-          <p class="skill-desc">Memasang dan mengonfigurasi AI agent.</p>
+          <p class="skill-desc">Memasang dan mengonfigurasi AI agent sampai bisa berjalan di perangkatmu.</p>
           <ul class="skill-list">
-            <li>Instalasi dan konfigurasi</li>
-            <li>Dipandu sampai jalan</li>
+            <li>Instalasi dan konfigurasi agent pilihanmu</li>
+            <li>Dipandu sampai agent jalan + panduan singkat penggunaan</li>
+            <li>Scope &amp; harga disepakati lewat email sebelum dikerjakan — tanpa mengirim password/seed/kunci API mentah</li>
           </ul>
           <div class="skill-foot">
             <div class="price">Hubungi Kami<small>penawaran khusus</small></div>
@@ -279,10 +322,11 @@
         <article class="card skill-card">
           <span class="skill-tag">Khusus</span>
           <h3>Pembuatan Skill Custom</h3>
-          <p class="skill-desc">Skill khusus, automation, kebutuhan bisnis kecil atau kreator.</p>
+          <p class="skill-desc">Skill khusus atau alur otomasi sesuai brief bisnismu.</p>
           <ul class="skill-list">
-            <li>Skill khusus sesuai permintaan</li>
+            <li>File <code>SKILL.md</code> sesuai brief yang disepakati + panduan pasang</li>
             <li>Otomasi untuk bisnis kecil &amp; kreator</li>
+            <li>Scope, waktu, dan harga disepakati lewat email sebelum pengerjaan dimulai</li>
           </ul>
           <div class="skill-foot">
             <div class="price">Hubungi Kami<small>penawaran khusus</small></div>
@@ -299,13 +343,14 @@
       <a href="./">Beranda</a>
       <a href="skills.html">Skills</a>
       <a href="layanan.html">Layanan</a>
+      <a href="about.html">Tentang</a>
       <a href="security-audit.html">Security Audit</a>
       <a href="terms.html">Terms of Service</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="mailto:anaknegerijp.service.me@gmail.com">Kontak</a>
     </nav>
     <p>&copy; 2026 XMRLABS x @Anaknegeri JP</p>
-    <p class="disclaimer">Analisis dan skill di situs ini bukan merupakan saran finansial atau investasi.</p>
+    <p class="disclaimer">Analisis dan skill di situs ini bersifat edukasi — bukan saran finansial atau investasi. Output AI dari skill bisa keliru dan harus diverifikasi ke sumber primer sebelum dipakai.</p>
   </footer>
 </div>
 
